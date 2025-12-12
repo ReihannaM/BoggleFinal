@@ -1,0 +1,14 @@
+.Summary-results-list {
+  text-align: center;
+  margin: 25px;
+}
+
+.Summary-results-list ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.Summary-results-list li {
+  font-size: 14pt;
+  line-height: 20pt;
+}

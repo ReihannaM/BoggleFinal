@@ -1,0 +1,177 @@
+/* -------------------- GLOBAL -------------------- */
+
+
+body {
+  background-color: #ffd1e8; /* soft pink */
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 20px auto;
+}
+
+/* -------------------- GRID / BOARD -------------------- */
+
+.board-container {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.board-row {
+  display: flex;
+  justify-content: center;
+}
+
+.tile {
+  background: white;
+  border: 2px solid #ff69b4;
+  border-radius: 12px;
+  font-size: 24px;
+  font-weight: bold;
+  width: 70px;
+  height: 70px;
+  margin: 8px;          /* spacing between tiles */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  transition: transform 0.15s ease;
+}
+
+.tile:hover {
+  transform: scale(1.08);
+}
+
+/* -------------------- INPUT & BUTTONS -------------------- */
+
+input.word-input {
+  margin-top: 20px;
+  padding: 10px;
+  width: 240px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 2px solid #ff69b4;
+  outline: none;
+}
+
+input.word-input:focus {
+  border-color: #e60072;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #ff69b4;
+  color: white;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background-color: #e60072;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  background-color: #ffb6d4;
+  cursor: default;
+}
+
+/* -------------------- DROPDOWN -------------------- */
+
+select.size-dropdown {
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #ff69b4;
+  font-size: 16px;
+  background: white;
+  margin-right: 10px;
+}
+
+/* -------------------- FOUND + MISSED WORDS -------------------- */
+
+.words-box {
+  margin: 20px auto;
+  width: 50%;
+  background: #ffe3f3;
+  border: 2px solid #ff69b4;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+}
+
+.words-box h3 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.words-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.words-box li {
+  font-size: 18px;
+  padding: 6px 0;
+  border-bottom: 1px solid #ffc0dd;
+}
+
+.words-box li:last-child {
+  border-bottom: none;
+}
+
+/* Highlight found words */
+.found {
+  color: green;
+  font-weight: bold;
+}
+
+/* Missed words appear faded */
+.missed {
+  color: #b30050;
+}
+
+/* -------------------- SUMMARY RESULTS -------------------- */
+
+.summary-box {
+  margin: 20px auto;
+  padding: 25px;
+  background: #ffe7f5;
+  border-radius: 12px;
+  width: 50%;
+  border: 2px solid #ff69b4;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+.summary-box h2 {
+  margin-top: 0;
+}
+
+/* -------------------- RESPONSIVE -------------------- */
+
+@media (max-width: 600px) {
+  .tile {
+    width: 55px;
+    height: 55px;
+    font-size: 18px;
+  }
+
+  input.word-input {
+    width: 80%;
+  }
+
+  .words-box, .summary-box {
+    width: 85%;
+  }
+}

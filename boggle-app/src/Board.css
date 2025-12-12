@@ -1,0 +1,26 @@
+.Board-div {
+  width: fit-content;
+  margin: 20px auto;
+  background-color: pink; /* requested */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.Tile-row {
+  display: flex;
+  justify-content: center;
+}
+
+.Tile {
+  width: 60px;
+  height: 60px;
+  margin: 8px; /* more spacing as requested */
+  background: white;
+  border-radius: 10px;
+  font-size: 30px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
